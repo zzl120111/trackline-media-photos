@@ -1,0 +1,24 @@
+{
+  "id": "member-gfriend-umji",
+  "sourceSHA256": "e017617f9d3ab9158ca4dd562863478ebca4e229b5d730d031302f24fa92e78c",
+  "sourceBytes": 10394831,
+  "sourceDimensions": [
+    2899,
+    4348
+  ],
+  "displaySHA256": "247a1efcdd6c63775b30dda8ab5af5cde34df357f70fff66b47677a730044da3",
+  "displayBytes": 680844,
+  "displayDimensions": [
+    1333,
+    2000
+  ],
+  "license": "CC BY 4.0",
+  "credit": "My Ode (마이오드 / @odetogf)",
+  "source": "https://odetogf.tistory.com/125",
+  "kind": "full-frame-HD-display-derivative",
+  "strictHd": false,
+  "requiresVerifiedOriginalArchive": true,
+  "displayPSNRvsResizedSource": 39.9,
+  "originalArchive": "https://github.com/zzl120111/trackline-media-photos/releases/tag/licensed-20261230-2230",
+  "originalArchiveSHA256": "218e44028691e187e65d5cde19ce0ed5a7fa3567b066f4b4b461c769977b627b"
+}

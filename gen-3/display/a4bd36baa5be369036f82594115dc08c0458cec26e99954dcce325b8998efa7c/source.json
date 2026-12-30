@@ -1,0 +1,24 @@
+{
+  "id": "member-mamamoo-moonbyul",
+  "sourceSHA256": "a4bd36baa5be369036f82594115dc08c0458cec26e99954dcce325b8998efa7c",
+  "sourceBytes": 1303093,
+  "sourceDimensions": [
+    1067,
+    1600
+  ],
+  "displaySHA256": "9f3f95fd5075cfd9794b3c5c2c4146ebb1a8e0d18b4164048ab24275d07c8b77",
+  "displayBytes": 452860,
+  "displayDimensions": [
+    1067,
+    1600
+  ],
+  "license": "CC BY 4.0",
+  "credit": "open!sesame",
+  "source": "https://opensesamego.tistory.com/64",
+  "kind": "full-frame-HD-display-derivative",
+  "strictHd": false,
+  "requiresVerifiedOriginalArchive": true,
+  "displayPSNRvsResizedSource": 41.99,
+  "originalArchive": "https://github.com/zzl120111/trackline-media-photos/releases/tag/licensed-20261230-2230",
+  "originalArchiveSHA256": "218e44028691e187e65d5cde19ce0ed5a7fa3567b066f4b4b461c769977b627b"
+}

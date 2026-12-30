@@ -1,0 +1,24 @@
+{
+  "id": "artist-iu",
+  "sourceSHA256": "e3a4948a6a73c376be9026980f50fce46cd935477dfb47e958645d609f2b958a",
+  "sourceBytes": 12748964,
+  "sourceDimensions": [
+    4000,
+    5329
+  ],
+  "displaySHA256": "1bda3b15e493a809b7fd581d25452677415c3366483e92622dec48b20233e00b",
+  "displayBytes": 465882,
+  "displayDimensions": [
+    1501,
+    2000
+  ],
+  "license": "CC BY 4.0",
+  "credit": "Selfiepod（셀카봉）",
+  "source": "https://selfiepod.tistory.com/125",
+  "kind": "full-frame-HD-display-derivative",
+  "strictHd": false,
+  "requiresVerifiedOriginalArchive": true,
+  "displayPSNRvsResizedSource": 42.69,
+  "originalArchive": "https://github.com/zzl120111/trackline-media-photos/releases/tag/licensed-20261230-2230",
+  "originalArchiveSHA256": "218e44028691e187e65d5cde19ce0ed5a7fa3567b066f4b4b461c769977b627b"
+}

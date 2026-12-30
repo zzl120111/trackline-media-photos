@@ -1,0 +1,24 @@
+{
+  "id": "member-gfriend-yuju",
+  "sourceSHA256": "5e097bb016e0603063993afe0d9764a7f1c43e75dc805805b4b7e0e38dc849c8",
+  "sourceBytes": 4017772,
+  "sourceDimensions": [
+    2000,
+    3000
+  ],
+  "displaySHA256": "1098e606ff14f4164331a4ed9fe6ac37530d8afa2155314be6924b2ce6a0388f",
+  "displayBytes": 561034,
+  "displayDimensions": [
+    1333,
+    2000
+  ],
+  "license": "CC BY 4.0",
+  "credit": "최유나전용",
+  "source": "https://yuna1004.tistory.com/625",
+  "kind": "full-frame-HD-display-derivative",
+  "strictHd": false,
+  "requiresVerifiedOriginalArchive": true,
+  "displayPSNRvsResizedSource": 41.66,
+  "originalArchive": "https://github.com/zzl120111/trackline-media-photos/releases/tag/licensed-20261230-2230",
+  "originalArchiveSHA256": "218e44028691e187e65d5cde19ce0ed5a7fa3567b066f4b4b461c769977b627b"
+}

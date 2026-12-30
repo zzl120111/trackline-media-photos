@@ -1,0 +1,24 @@
+{
+  "id": "member-dreamcatcher-sua",
+  "sourceSHA256": "fd446eb37daffae6f76202847c03055d2994d9a0fb61c865c1a845bde8358fec",
+  "sourceBytes": 1546041,
+  "sourceDimensions": [
+    1500,
+    1000
+  ],
+  "displaySHA256": "2a6dc3c6485ea3ab9a6369a6c1cd4d65b0b91a5ae0bbc8c89e0422d7ed45a720",
+  "displayBytes": 373866,
+  "displayDimensions": [
+    1500,
+    1000
+  ],
+  "license": "CC BY 4.0",
+  "credit": "덕후는 사진을 남긴다 (duckleavepics)",
+  "source": "https://duckleavepics.tistory.com/70",
+  "kind": "full-frame-HD-display-derivative",
+  "strictHd": false,
+  "requiresVerifiedOriginalArchive": true,
+  "displayPSNRvsResizedSource": 34.58,
+  "originalArchive": "https://github.com/zzl120111/trackline-media-photos/releases/tag/licensed-20261230-2230",
+  "originalArchiveSHA256": "218e44028691e187e65d5cde19ce0ed5a7fa3567b066f4b4b461c769977b627b"
+}

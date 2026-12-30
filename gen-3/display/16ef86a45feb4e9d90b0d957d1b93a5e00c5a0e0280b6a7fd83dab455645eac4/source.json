@@ -1,0 +1,24 @@
+{
+  "id": "member-dreamcatcher-siyeon",
+  "sourceSHA256": "16ef86a45feb4e9d90b0d957d1b93a5e00c5a0e0280b6a7fd83dab455645eac4",
+  "sourceBytes": 1443933,
+  "sourceDimensions": [
+    1000,
+    1500
+  ],
+  "displaySHA256": "6709c1cb1257b1ec5a14bd5dc23002d6dcf33934b2177c62e7c3522d38475cf0",
+  "displayBytes": 422166,
+  "displayDimensions": [
+    1000,
+    1500
+  ],
+  "license": "CC BY 4.0",
+  "credit": "덕후는 사진을 남긴다 (duckleavepics)",
+  "source": "https://duckleavepics.tistory.com/71",
+  "kind": "full-frame-HD-display-derivative",
+  "strictHd": false,
+  "requiresVerifiedOriginalArchive": true,
+  "displayPSNRvsResizedSource": 37.42,
+  "originalArchive": "https://github.com/zzl120111/trackline-media-photos/releases/tag/licensed-20261230-2230",
+  "originalArchiveSHA256": "218e44028691e187e65d5cde19ce0ed5a7fa3567b066f4b4b461c769977b627b"
+}
