@@ -7,7 +7,9 @@ on:
       - '.github/workflows/display-pages.yml'
       - 'scripts/prepare-gallery-display-pages.py'
       - 'gallery-display-index.json'
+      - 'gallery-native-mirror-index.json'
       - '**/display/**'
+      - '**/display-original/**'
 permissions:
   contents: read
 concurrency:
@@ -24,8 +26,10 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /gallery-display-index.json
+            /gallery-native-mirror-index.json
             /scripts/prepare-gallery-display-pages.py
             /*/display/**
+            /*/display-original/**
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
