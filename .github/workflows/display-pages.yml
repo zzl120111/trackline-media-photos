@@ -1,0 +1,53 @@
+name: Publish verified gallery previews
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/display-pages.yml'
+      - 'scripts/prepare-gallery-display-pages.py'
+      - 'gallery-display-index.json'
+      - '**/display/**'
+permissions:
+  contents: read
+concurrency:
+  group: trackline-media-display-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /gallery-display-index.json
+            /scripts/prepare-gallery-display-pages.py
+            /*/display/**
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate approved previews and prepare isolated Pages artifact
+        run: |
+          python -m pip install --disable-pip-version-check Pillow==13.0.0
+          python scripts/prepare-gallery-display-pages.py . public gallery-display-index.json
+          test -s public/gallery-display-index.json
+          test -f public/.nojekyll
+          test "$(du -sb public | cut -f1)" -le 900000000
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
