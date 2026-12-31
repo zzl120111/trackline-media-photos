@@ -12,7 +12,23 @@ def prepare(root,stage,manifest):
  doc=json.loads(manifest.read_text());assert doc['schema']=='trackline-gallery-display-index.v1'
  files={};total=0
  for sha,row in doc['sources'].items():
-  assert sha==row['sourceSha256'] and row['sourceOriginal'].startswith('https://raw.githubusercontent.com/zzl120111/trackline-media-photos/')
+  assert sha==row['sourceSha256']
+  if row.get('sourceSegmentedPath'):
+   sf=root/'gallery-segmented-original-index.json';data=sf.read_bytes()
+   assert hashlib.sha256(data).hexdigest()==row['sourceSegmentedManifestSha256']
+   sd=json.loads(data);assert sd['schema']=='trackline-segmented-native-originals.v1'
+   matches=[x for x in sd['originals'] if x['sourceSha256']==sha]
+   assert len(matches)==1
+   x=matches[0];assert x['path']==row['sourceSegmentedPath'] and row['sourceOriginal']=='https://zzl120111.github.io/trackline-media-photos/'+x['path']
+   assert [x['width'],x['height'],x['bytes'],x['sourcePage'],x['sourceUrl'],x['credit'],x['license'],x['licenseUrl']]==[row['sourceOriginalWidth'],row['sourceOriginalHeight'],row['sourceOriginalBytes'],row['sourcePage'],row['sourceUrl'],row['credit'],row['license'],row['licenseUrl']]
+   assert CC.fullmatch(x['licenseUrl'])
+  elif not row['sourceOriginal'].startswith('https://raw.githubusercontent.com/zzl120111/trackline-media-photos/'):
+   local=row.get('sourceLocalPath','');proof=row.get('sourceLocalProof',{})
+   assert re.fullmatch(r'assets/artist-photos/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)',local)
+   assert row['sourceLocalSha256']==sha and row['sourceOriginal']=='https://zzl120111.github.io/trackline/'+local
+   assert proof.get('url')==row['sourceOriginal'] and proof.get('publicVerified') is True and proof.get('httpStatus')==200 and proof.get('verifiedSha256')==sha
+   assert proof.get('verifiedWidth')==row['sourceOriginalWidth'] and proof.get('verifiedHeight')==row['sourceOriginalHeight'] and proof.get('verifiedBytes')==row['sourceOriginalBytes']
+   assert proof.get('verifiedContentType') in ('image/jpeg','image/png','image/webp') and proof.get('verifiedAt')
   for v in row['variants']:
    rel=v['path'];m=RX.fullmatch(rel)
    assert m and m[1]==sha and m[2]==v['sha256'] and v['sourceSha256']==sha

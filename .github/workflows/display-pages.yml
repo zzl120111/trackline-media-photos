@@ -8,8 +8,11 @@ on:
       - 'scripts/prepare-gallery-display-pages.py'
       - 'gallery-display-index.json'
       - 'gallery-native-mirror-index.json'
+      - 'gallery-segmented-original-index.json'
+      - 'scripts/assemble-media-originals.py'
       - '**/display/**'
       - '**/display-original/**'
+      - '**/original-parts/**'
 permissions:
   contents: read
 concurrency:
@@ -27,9 +30,12 @@ jobs:
           sparse-checkout: |
             /gallery-display-index.json
             /gallery-native-mirror-index.json
+            /gallery-segmented-original-index.json
+            /scripts/assemble-media-originals.py
             /scripts/prepare-gallery-display-pages.py
             /*/display/**
             /*/display-original/**
+            /*/original-parts/**
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -37,6 +43,9 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check Pillow==13.0.0
           python scripts/prepare-gallery-display-pages.py . public gallery-display-index.json
+          if test -s gallery-segmented-original-index.json; then
+            python scripts/assemble-media-originals.py . gallery-segmented-original-index.json public --prior-bytes "$(du -sb public | cut -f1)"
+          fi
           test -s public/gallery-display-index.json
           test -f public/.nojekyll
           test "$(du -sb public | cut -f1)" -le 900000000

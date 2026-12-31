@@ -1,0 +1,91 @@
+{
+  "schema": "trackline-segmented-native-originals.v1",
+  "originals": [
+    {
+      "id": "member-tvxq-yoochun",
+      "path": "gen-2/originals/22018b7e1a576c074865c268761fcd4172303c43194650f2b68e539aa93ed45c.jpg",
+      "sha256": "22018b7e1a576c074865c268761fcd4172303c43194650f2b68e539aa93ed45c",
+      "sourceSha256": "22018b7e1a576c074865c268761fcd4172303c43194650f2b68e539aa93ed45c",
+      "bytes": 10439329,
+      "width": 6144,
+      "height": 4396,
+      "format": "JPEG",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "LG전자 (LGEPR / LG Electronics official advertising still photography)",
+      "sourcePage": "https://www.flickr.com/photos/lge/6242348953/",
+      "sourceUrl": "https://www.flickr.com/photos/lge/6242348953/",
+      "sourceDate": "2011-07-13",
+      "sourceOriginalArchive": "https://www.flickr.com/photos/lge/albums/72157627889589498/",
+      "sourceOriginalArchiveSha256": "65b763f82f0cd2ac35b098029cdbe6e69728d7a7c01a75b8c0f14b4241865fc8",
+      "sourceArchiveEntry": "lg--q2-----jyj_6242348953_o.jpg",
+      "strictArchivePending": true,
+      "parts": [
+        {
+          "sequence": 0,
+          "path": "gen-2/original-parts/22018b7e1a576c074865c268761fcd4172303c43194650f2b68e539aa93ed45c/000.bin",
+          "bytes": 4194304,
+          "sha256": "f04963c5bb01688834d2957d21fcc9183369a97b2f0ef6a7ddac006dfb5be1ac",
+          "gitBlobSha1": "58c2e8e04a6e3cd84caeb2a26a41261fbe314a3f"
+        },
+        {
+          "sequence": 1,
+          "path": "gen-2/original-parts/22018b7e1a576c074865c268761fcd4172303c43194650f2b68e539aa93ed45c/001.bin",
+          "bytes": 4194304,
+          "sha256": "e59452bf3e51973e0435c72839d60c3271c9527af99bf53e00bf31a39b1ea2dd",
+          "gitBlobSha1": "b15afd1248570331d7fc20051d28e12a0df3c949"
+        },
+        {
+          "sequence": 2,
+          "path": "gen-2/original-parts/22018b7e1a576c074865c268761fcd4172303c43194650f2b68e539aa93ed45c/002.bin",
+          "bytes": 2050721,
+          "sha256": "720878088bce5ddd84d360dfacf778c6780b78936f96c4597e384aa1a6fb07de",
+          "gitBlobSha1": "24afde3fd1f90a6fc875d76770544752a8a0aff0"
+        }
+      ]
+    },
+    {
+      "id": "member-tvxq-yoochun",
+      "path": "gen-2/originals/5040d1857aa5c3f4374c59015c09251b2e269d0707f376eb3072df5c454775d9.jpg",
+      "sha256": "5040d1857aa5c3f4374c59015c09251b2e269d0707f376eb3072df5c454775d9",
+      "sourceSha256": "5040d1857aa5c3f4374c59015c09251b2e269d0707f376eb3072df5c454775d9",
+      "bytes": 12478566,
+      "width": 4096,
+      "height": 6444,
+      "format": "JPEG",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "LG전자 (LGEPR / LG Electronics official advertising still photography)",
+      "sourcePage": "https://www.flickr.com/photos/lge/6242873446/",
+      "sourceUrl": "https://www.flickr.com/photos/lge/6242873446/",
+      "sourceDate": "2011-07-13",
+      "sourceOriginalArchive": "https://www.flickr.com/photos/lge/albums/72157627889589498/",
+      "sourceOriginalArchiveSha256": "65b763f82f0cd2ac35b098029cdbe6e69728d7a7c01a75b8c0f14b4241865fc8",
+      "sourceArchiveEntry": "lg--q2-----jyj_6242873446_o.jpg",
+      "strictArchivePending": true,
+      "parts": [
+        {
+          "sequence": 0,
+          "path": "gen-2/original-parts/5040d1857aa5c3f4374c59015c09251b2e269d0707f376eb3072df5c454775d9/000.bin",
+          "bytes": 4194304,
+          "sha256": "b20b001dcd3b8ef14dbdc4a9d0ff64c70fcf09e825c6e452e01d4d74976224f9",
+          "gitBlobSha1": "b3e601b1f22b60bf9d5a65b5fdf39dc5e1353ea9"
+        },
+        {
+          "sequence": 1,
+          "path": "gen-2/original-parts/5040d1857aa5c3f4374c59015c09251b2e269d0707f376eb3072df5c454775d9/001.bin",
+          "bytes": 4194304,
+          "sha256": "6fd331dc5afd238d998a83a032370241db01fd9a1151c28d64d452432f8e12dc",
+          "gitBlobSha1": "b5596d005c861dbfcfbc274550db0c7feafc6e4e"
+        },
+        {
+          "sequence": 2,
+          "path": "gen-2/original-parts/5040d1857aa5c3f4374c59015c09251b2e269d0707f376eb3072df5c454775d9/002.bin",
+          "bytes": 4089958,
+          "sha256": "eeaa22010ce8a3e73f50324a6eff2a9130ac3c09136af747d9807851b1a40096",
+          "gitBlobSha1": "bcca87824350c1d81ef3af7bf121ec98bccaf02a"
+        }
+      ]
+    }
+  ]
+}
