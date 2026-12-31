@@ -2,7 +2,7 @@
 import argparse,hashlib,json,pathlib,re,shutil
 from PIL import Image
 RX=re.compile(r'^(?:gen-[1-9][0-9]*|unclassified|solo)/display/([0-9a-f]{64})/([0-9a-f]{64})\.webp$')
-CC=re.compile(r'^https://creativecommons\.org/licenses/(?:by|by-sa)/(?:2\.0|2\.5|3\.0|4\.0)/$')
+CC=re.compile(r'^https://creativecommons\.org/licenses/(?:by|by-sa)/(?:2\.0|2\.5|3\.0|4\.0)/?$')
 def permitted(v):
  u=v['licenseUrl'];label=v['license']
  return bool(not re.search(r'\bND\b|NoDerivatives|禁止改作|禁止修改',label,re.I) and (CC.fullmatch(u) or (u.startswith('https://www.kogl.or.kr/') and re.search(r'KOGL\s*(?:Type\s*)?1\b|공공누리\s*제?1유형',label,re.I))))
