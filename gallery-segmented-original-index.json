@@ -86,6 +86,88 @@
           "gitBlobSha1": "bcca87824350c1d81ef3af7bf121ec98bccaf02a"
         }
       ]
+    },
+    {
+      "id": "artist-spica",
+      "path": "gen-3/originals/ecb1532fb1c2e824b619428583b360076c39e6adf6cd2cae8cb6212d0cee7a22.jpg",
+      "sha256": "ecb1532fb1c2e824b619428583b360076c39e6adf6cd2cae8cb6212d0cee7a22",
+      "sourceSha256": "ecb1532fb1c2e824b619428583b360076c39e6adf6cd2cae8cb6212d0cee7a22",
+      "bytes": 11362566,
+      "width": 5472,
+      "height": 3648,
+      "format": "JPEG",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "Michael Duangdara (techjunkie452)",
+      "sourcePage": "https://www.flickr.com/photos/mduangdara/15519327515/",
+      "sourceUrl": "https://www.flickr.com/photos/mduangdara/15519327515/",
+      "sourceDate": "2014-08-10",
+      "sourceRenditionOnly": true,
+      "strictHd": false,
+      "parts": [
+        {
+          "sequence": 0,
+          "path": "gen-3/original-parts/ecb1532fb1c2e824b619428583b360076c39e6adf6cd2cae8cb6212d0cee7a22/000.bin",
+          "bytes": 4194304,
+          "sha256": "f881d205242e6078563ce8b751d15d21bde495fe199712e5a4d32acaaa95df30",
+          "gitBlobSha1": "1e10a41bbf4cd7c695696efbf10ee247a2fa227d"
+        },
+        {
+          "sequence": 1,
+          "path": "gen-3/original-parts/ecb1532fb1c2e824b619428583b360076c39e6adf6cd2cae8cb6212d0cee7a22/001.bin",
+          "bytes": 4194304,
+          "sha256": "75afe082356fee65112c58a3c20b0fa3013a187cf354de79b0d4563d92a5f67f",
+          "gitBlobSha1": "9addfbc5886acec50c465cf553b5d4e61a7ecd20"
+        },
+        {
+          "sequence": 2,
+          "path": "gen-3/original-parts/ecb1532fb1c2e824b619428583b360076c39e6adf6cd2cae8cb6212d0cee7a22/002.bin",
+          "bytes": 2973958,
+          "sha256": "a90268139d0acba221bead6e75c0be2cc2ad99882b8a01d0336d9b9e4bd61f1e",
+          "gitBlobSha1": "708c540a654f34cccb45a8d5bb6e0fde0c73a49f"
+        }
+      ]
+    },
+    {
+      "id": "artist-spica",
+      "path": "gen-3/originals/7cd8a1d973a30e17aa8261d0894b74a43461e086676b854473828c629a8d060a.jpg",
+      "sha256": "7cd8a1d973a30e17aa8261d0894b74a43461e086676b854473828c629a8d060a",
+      "sourceSha256": "7cd8a1d973a30e17aa8261d0894b74a43461e086676b854473828c629a8d060a",
+      "bytes": 10514629,
+      "width": 5472,
+      "height": 3648,
+      "format": "JPEG",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "Michael Duangdara (techjunkie452)",
+      "sourcePage": "https://www.flickr.com/photos/mduangdara/15516162161/",
+      "sourceUrl": "https://www.flickr.com/photos/mduangdara/15516162161/",
+      "sourceDate": "2014-08-10",
+      "sourceRenditionOnly": true,
+      "strictHd": false,
+      "parts": [
+        {
+          "sequence": 0,
+          "path": "gen-3/original-parts/7cd8a1d973a30e17aa8261d0894b74a43461e086676b854473828c629a8d060a/000.bin",
+          "bytes": 4194304,
+          "sha256": "4def8471a74f8a42d344e6afe9f85551fd60a576aa9cd1a33455e8e5ebc58f2b",
+          "gitBlobSha1": "5e7300b9d83bdaafbab34c449eb3a63733258f9c"
+        },
+        {
+          "sequence": 1,
+          "path": "gen-3/original-parts/7cd8a1d973a30e17aa8261d0894b74a43461e086676b854473828c629a8d060a/001.bin",
+          "bytes": 4194304,
+          "sha256": "1597369883d286c5b4df7e734bf6ae2ff014669ef096dc02efb4de8b52ce6cc5",
+          "gitBlobSha1": "a39d28c08b21de4ee304ee715e74ad1253c503b9"
+        },
+        {
+          "sequence": 2,
+          "path": "gen-3/original-parts/7cd8a1d973a30e17aa8261d0894b74a43461e086676b854473828c629a8d060a/002.bin",
+          "bytes": 2126021,
+          "sha256": "3171c78ad45a3a698f46f9e45c0e3dbae56edc4b5f3ad6458b60597c0b86b5bb",
+          "gitBlobSha1": "7301eea600fcfee08dfcd9290e480f6e9a92d024"
+        }
+      ]
     }
   ]
 }
